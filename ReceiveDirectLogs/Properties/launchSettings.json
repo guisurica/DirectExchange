@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ReceiveDirectLogs": {
+      "commandName": "Project",
+      "commandLineArgs": "info warning error"
+    }
+  }
+}

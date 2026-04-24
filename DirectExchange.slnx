@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DirectExchange/DirectExchange.csproj" />
+  <Project Path="ReceiveDirectLogs/ReceiveDirectLogs.csproj" />
+</Solution>

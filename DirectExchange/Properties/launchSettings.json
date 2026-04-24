@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "DirectExchange": {
+      "commandName": "Project",
+      "commandLineArgs": "error \"Run.Run.ErrorisComming\""
+    }
+  }
+}
